@@ -1,0 +1,39 @@
+:root {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #292929;
+    background: #fff;
+    --accent: #d9343b;
+    --line: #dedede;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 680px; padding: 28px 24px 48px; margin: auto; }
+header { border-bottom: 1px solid #eee; padding-bottom: 18px; margin-bottom: 26px; }
+h1 { margin: 0; font-size: 26px; letter-spacing: .015em; }
+h2 { margin: 0; font-size: 17px; }
+.note { font-size: 13px; color: #666; line-height: 1.8; margin: 0 0 26px; }
+fieldset { min-width: 0; border: 0; margin: 0 0 24px; padding: 0; }
+legend { width: 100%; font-size: 17px; font-weight: 700; margin-bottom: 12px; padding: 0; }
+legend span { font-size: 13px; color: #666; font-weight: 400; float: right; }
+.fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+label { display: block; font-size: 12px; font-weight: 650; color: #555; letter-spacing: .04em; }
+input, textarea, button { font: inherit; }
+input, textarea { width: 100%; border: 1px solid #ccc; border-radius: 7px; color: #292929; background: #fff; }
+input { display: block; font-size: 18px; font-weight: 400; margin-top: 6px; padding: 12px; min-height: 48px; }
+input::placeholder { color: #888; }
+button { cursor: pointer; border: 1px solid #bbb; border-radius: 24px; background: #fff; color: #333; font-weight: 650; padding: 9px 18px; }
+button:hover { background: #f4f4f4; }
+button.primary { display: block; margin: 30px auto 0; min-width: 200px; background: var(--accent); border-color: var(--accent); color: #fff; padding: 12px 26px; }
+button.primary:hover { background: #bd202a; }
+:focus-visible { outline: 3px solid #f2a3a6; outline-offset: 3px; }
+[aria-invalid="true"] { border-color: #b92330; }
+.error { color: #b92330; font-size: 13px; line-height: 1.6; }
+.result { border-top: 1px solid #eee; margin-top: 32px; padding-top: 22px; }
+.result-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.result-head button { font-size: 13px; }
+textarea { padding: 13px; font-family: ui-monospace, Consolas, monospace; font-size: 14px; line-height: 1.7; background: #f7f7f7; resize: vertical; }
+.result-note { margin: 8px 0 0; }
+#status { font-size: 13px; min-height: 20px; color: #555; margin: 8px 0 0; }
+footer { margin-top: 48px; font-size: 12px; color: #666; text-align: center; line-height: 1.6; }
+[hidden] { display: none !important; }
+@media (max-width: 480px) { main { padding: 20px 16px 32px; } .fields { gap: 10px; } h1 { font-size: 23px; } button.primary { width: 100%; } }
