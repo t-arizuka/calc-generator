@@ -6,8 +6,8 @@ function calculate(viewFrom, viewTo, fontFrom, fontTo) {
     if (!values.every(value => typeof value === 'number' && Number.isFinite(value))) {
         throw new Error('4つの項目に数値を入力してください。');
     }
-    if (viewFrom <= 0 || viewTo <= viewFrom) {
-        throw new Error('ビューポートは0より大きく、TOはFROMより大きい値にしてください。');
+    if (viewFrom <= 0 || viewTo <= 0 || viewTo === viewFrom) {
+        throw new Error('ビューポートは0より大きく、FROMとTOは異なる値にしてください。');
     }
     if (fontFrom < 0 || fontTo < 0) {
         throw new Error('フォントサイズは0以上の値にしてください。');
@@ -56,7 +56,7 @@ if (typeof document !== 'undefined') {
             panel.hidden = false;
         } catch (err) {
             const invalid = fields.filter((field, i) => !Number.isFinite(values[i]) || (i < 2 ? values[i] <= 0 : values[i] < 0));
-            if (!invalid.length && values[1] <= values[0]) invalid.push(fields[1]);
+            if (!invalid.length && values[1] === values[0]) invalid.push(fields[1]);
             invalid.forEach(field => field.setAttribute('aria-invalid', 'true'));
             error.textContent = err.message;
             error.hidden = false;
