@@ -12,7 +12,7 @@
 <body>
 <main>
     <header><h1>Calc Generator</h1></header>
-    <p class="note">前提：<code>html { font-size: 62.5%; }</code><br>1rem = 10px（ブラウザ標準16pxの場合）</p>
+    <p class="note" id="rem-note">前提：<code>html { font-size: 62.5%; }</code><br>1rem = 10px（ブラウザ標準16pxの場合）</p>
     <form id="calculator" novalidate>
         <fieldset>
             <legend>ビューポート <span>単位：px</span></legend>
@@ -22,7 +22,7 @@
             </div>
         </fieldset>
         <fieldset>
-            <legend>フォントサイズ <span>単位：rem</span></legend>
+            <legend>フォントサイズ <span class="unit-picker"><label for="font-unit">単位：</label><select id="font-unit"><option value="rem" selected>rem</option><option value="px">px</option></select></span></legend>
             <div class="fields">
                 <label for="font-from">FROM<input id="font-from" type="number" inputmode="decimal" min="0" step="any" placeholder="2.1" required></label>
                 <label for="font-to">TO<input id="font-to" type="number" inputmode="decimal" min="0" step="any" placeholder="3.1" required></label>

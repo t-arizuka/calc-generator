@@ -17,7 +17,10 @@ legend { width: 100%; font-size: 17px; font-weight: 700; margin-bottom: 12px; pa
 legend span { font-size: 13px; color: #666; font-weight: 400; float: right; }
 .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 label { display: block; font-size: 12px; font-weight: 650; color: #555; letter-spacing: .04em; }
-input, textarea, button { font: inherit; }
+input, textarea, button, select { font: inherit; }
+.unit-picker { display: inline-flex; align-items: center; gap: 5px; }
+.unit-picker label { font-weight: 400; letter-spacing: 0; font-size: 13px; }
+.unit-picker select { border: 1px solid #ccc; border-radius: 6px; padding: 3px 7px; background: #fff; color: #292929; cursor: pointer; }
 input, textarea { width: 100%; border: 1px solid #ccc; border-radius: 7px; color: #292929; background: #fff; }
 input { display: block; font-size: 18px; font-weight: 400; margin-top: 6px; padding: 12px; min-height: 48px; }
 input::placeholder { color: #888; }
